@@ -1,0 +1,1 @@
+# ATIVIDADE-PR-TICA-AVALIA-O-07---Ambiente-Hier-rquico-Configura-es-de-VLANs-tipo-Trunk
